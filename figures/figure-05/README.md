@@ -4,11 +4,11 @@
 
 **Three author-supplied panel prompts** · Artwork review pending
 
-| Panel | Subject | Supplied filename | Record |
-| --- | --- | --- | --- |
-| A | Input representations and model architectures | `image_291622.png` | [Prompt A](panel-a/initial_prompt.md) |
-| B | Four approaches to explainability | `image_291642.png` | [Prompt B](panel-b/initial_prompt.md) |
-| C | Proposed translational applications | `image_2918f0.png` | [Prompt C](panel-c/initial_prompt.md) |
+| Panel | Subject | Record |
+| --- | --- | --- |
+| A | Input representations and model architectures | [Prompt A](panel-a/initial_prompt.md) |
+| B | Four approaches to explainability | [Prompt B](panel-b/initial_prompt.md) |
+| C | Proposed translational applications | [Prompt C](panel-c/initial_prompt.md) |
 
 The PNG filenames identify the panels. The images are not included.
 
