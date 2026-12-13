@@ -4,11 +4,11 @@
 
 **Three original prompts supplied by the author** · Artwork review pending
 
-| Panel | Subject | Supplied filename | Record |
-| :--- | :--- | :--- | :--- |
-| A | Peptide maturation and sequence encoding | `image_290e61.png` | [Original prompt](panel-a/initial_prompt.md) |
-| B | Contextual residue embeddings and pooling | `image_290e81.png` | [Original prompt](panel-b/initial_prompt.md) |
-| C | Structure, electrostatic potential and distance maps | `image_290ea3.png` | [Original prompt](panel-c/initial_prompt.md) |
+| Panel | Subject | Record |
+| :--- | :--- | :--- |
+| A | Peptide maturation and sequence encoding | [Original prompt](panel-a/initial_prompt.md) |
+| B | Contextual residue embeddings and pooling | [Original prompt](panel-b/initial_prompt.md) |
+| C | Structure, electrostatic potential and distance maps | [Original prompt](panel-c/initial_prompt.md) |
 
 The filenames identify the panels. The PNG files are not included.
 
