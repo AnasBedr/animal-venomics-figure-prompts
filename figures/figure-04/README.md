@@ -4,7 +4,6 @@
 
 [View the combined prompt for panels A and B](initial_prompt.md) · Artwork review pending
 
-The author supplied a single prompt for `image_2915a4.jpg`. The JPEG is not included.
 
 | Panel | Subject |
 | --- | --- |
