@@ -4,8 +4,6 @@
 
 [View original prompt for panels A and B](initial_prompt.md) · Artwork review pending
 
-The author supplied one generation prompt for both panels of `image_2911c9.jpg`. The image file is not included.
-
 | Panel | Subject |
 | --- | --- |
 | A · Top | Protein graph with backbone, spatial and disulfide edges |
