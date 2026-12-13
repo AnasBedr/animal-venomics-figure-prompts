@@ -4,10 +4,10 @@
 
 **Two author-supplied panel prompts** · Artwork review pending
 
-| Panel | Subject | Supplied filename | Record |
-| --- | --- | --- | --- |
-| A | Taxonomic representation in Tox-Prot | `image_291260.png` | [Prompt A](panel-a/initial_prompt.md) |
-| B | Easy and challenging negatives | `image_291287.png` | [Prompt B](panel-b/initial_prompt.md) |
+| Panel | Subject | Record |
+| --- | --- | --- |
+| A | Taxonomic representation in Tox-Prot | [Prompt A](panel-a/initial_prompt.md) |
+| B | Easy and challenging negatives | [Prompt B](panel-b/initial_prompt.md) |
 
 The PNG files are not included. Panel B retains the author's inline note about a rendering typo. The proposed edit below is separate from the supplied prompt.
 
