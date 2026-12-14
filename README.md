@@ -3,26 +3,31 @@
 <h1 align="center">Artificial intelligence in animal venom research</h1>
 <p align="center"><em>Advances, challenges and future directions</em></p>
 
-<p align="center"><strong>11 initial prompts</strong> &nbsp; · &nbsp; <strong>6 revision prompts</strong> &nbsp; · &nbsp; <strong>5 numbered figures</strong> &nbsp; · &nbsp; <strong>1 graphical abstract</strong></p>
+<p align="center">
+  <a href="#figure-index"><img src="assets/nav/figures.svg" alt="Figure index" height="40"></a>
+  <a href="#revision-notes"><img src="assets/nav/history.svg" alt="Revisions" height="40"></a>
+  <a href="#image-generation"><img src="assets/nav/source.svg" alt="Provenance" height="40"></a>
+  <a href="https://github.com/AnasBedr/animal-venomics-figure-prompts/archive/refs/heads/main.zip"><img src="assets/nav/download.svg" alt="Download ZIP" height="40"></a>
+</p>
 
-<p align="center"><a href="#figure-index">Browse figures</a> &nbsp; / &nbsp; <a href="#image-generation">Image generation</a> &nbsp; / &nbsp; <a href="#reading-the-archive">Reading the archive</a></p>
-
----
+<p align="center"><strong>11</strong> initial prompts &nbsp; · &nbsp; <strong>6</strong> revisions &nbsp; · &nbsp; <strong>5</strong> figures &nbsp; · &nbsp; <strong>1</strong> graphical abstract</p>
 
 ## Figure index
 
-Select a figure for its provenance and review notes. The last two columns link to the initial prompts and subsequent edits. Figures 2 and 4 each use one initial prompt for both panels.
+Select a figure to read its provenance and review notes, or a panel letter to open its prompt. Figures 2 and 4 each use one prompt for both panels. The ZIP includes all archived records and prompts. The manuscript artwork is excluded.
 
-| Figure | Topic | Initial prompts | Revision prompts |
+| Figure | Topic | Initial | Revisions |
 | :--- | :--- | :--- | :--- |
-| [Graphical abstract](figures/graphical-abstract/README.md) | AI in Animal Venom Discovery & Therapeutics | [Prompt](figures/graphical-abstract/initial_prompt.md) | — |
+| [Graphical abstract](figures/graphical-abstract/README.md) | AI in venom discovery and therapeutics | [Prompt](figures/graphical-abstract/initial_prompt.md) | — |
 | [Figure 1](figures/figure-01/README.md) | Peptide sequences and structural representations | [A](figures/figure-01/panel-a/initial_prompt.md) · [B](figures/figure-01/panel-b/initial_prompt.md) · [C](figures/figure-01/panel-c/initial_prompt.md) | — |
 | [Figure 2](figures/figure-02/README.md) | Geometric graphs and multimodal representations | [A and B](figures/figure-02/initial_prompt.md) | — |
-| [Figure 3](figures/figure-03/README.md) | Taxonomic coverage and negative sets | [A](figures/figure-03/panel-a/initial_prompt.md) · [B](figures/figure-03/panel-b/initial_prompt.md) | [A (2)](figures/figure-03/panel-a/revision_prompts.md) · [B (1)](figures/figure-03/panel-b/revision_prompts.md) |
+| [Figure 3](figures/figure-03/README.md) | Taxonomic coverage and negative controls | [A](figures/figure-03/panel-a/initial_prompt.md) · [B](figures/figure-03/panel-b/initial_prompt.md) | [A (2)](figures/figure-03/panel-a/revision_prompts.md) · [B (1)](figures/figure-03/panel-b/revision_prompts.md) |
 | [Figure 4](figures/figure-04/README.md) | Sequence partitioning and functional annotation | [A and B](figures/figure-04/initial_prompt.md) | — |
 | [Figure 5](figures/figure-05/README.md) | Explainability and proposed applications | [A](figures/figure-05/panel-a/initial_prompt.md) · [B](figures/figure-05/panel-b/initial_prompt.md) · [C](figures/figure-05/panel-c/initial_prompt.md) | [B (2)](figures/figure-05/panel-b/revision_prompts.md) · [C (1)](figures/figure-05/panel-c/revision_prompts.md) |
 
-### Revision notes
+**Start with [Figure 3A](figures/figure-03/README.md).** Compare the [initial prompt](figures/figure-03/panel-a/initial_prompt.md) with the [two revisions](figures/figure-03/panel-a/revision_prompts.md) to see how the chart changed from a breakdown by taxon to a comparison across three years.
+
+## Revision notes
 
 - **Figure 3A** · Two edits updated the taxonomic data and aligned the colors with the legend. Entry counts and combined percentages for the four orders come from [Kirchhoff et al. (2026)](https://doi.org/10.1093/database/baag032). The share for all remaining orders is the complement of the published percentage.
 - **Figure 3B** · One edit clarified the role of matched controls and the risk of shortcut learning.
@@ -32,13 +37,15 @@ Select a figure for its provenance and review notes. The last two columns link t
 ## Image generation
 
 > [!NOTE]
-> The author generated the graphical abstract and Figures 1–5 using **Gemini 4 Hydrogen**’s built-in image generation and editing capabilities, powered by **Nano Banana 3**.
+> The author reports generating the graphical abstract and Figures 1–5 using **Gemini 4 Hydrogen**’s built-in image generation and editing capabilities, powered by **Nano Banana 3**.
 
 | Source | Documentation |
 | :--- | :--- |
 | Platform | [Gemini 4 Hydrogen](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-Hydrogen/) |
 | Image generation and editing | [Nano Banana 3 in Gemini](https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/) |
 | Provenance | The author supplied the prompts and model names. Generation dates and settings are unavailable. |
+
+The repository banner is separate from the manuscript figures. Its illustration was generated with OpenAI’s image generation tool and combined with typography in SVG.
 
 ## Reading the archive
 
@@ -65,4 +72,4 @@ This archive contains prompts and figure records. Artwork filenames identify the
 
 ---
 
-<p align="center"><a href="#figure-index">↑ Return to the figure index</a></p>
+<p align="center"><a href="#figure-index">↑ Figure index</a> &nbsp; · &nbsp; <a href="https://github.com/AnasBedr/animal-venomics-figure-prompts/commits/main/">Commit history</a> &nbsp; · &nbsp; <a href="https://github.com/AnasBedr/animal-venomics-figure-prompts/issues">Report an issue</a></p>
