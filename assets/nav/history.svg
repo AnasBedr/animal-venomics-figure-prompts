@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="121" height="40" viewBox="0 0 121 40" role="img">
+<title>Revisions</title>
+<rect x=".5" y=".5" width="120" height="39" rx="8" fill="#0a2135" stroke="#6a9caa" stroke-opacity=".5"/>
+<path transform="translate(13 11) scale(.75)" d="M3 5v6h6 M3 11a9 9 0 1 1 2 7 M12 7v6l4 2" stroke="#7ae5d3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="40" y="25" fill="#f3f8fa" font-family="Arial, sans-serif" font-weight="bold" font-size="14">Revisions</text></svg>

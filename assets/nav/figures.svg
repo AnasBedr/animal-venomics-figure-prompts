@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="135" height="40" viewBox="0 0 135 40" role="img">
+<title>Figure index</title>
+<rect x=".5" y=".5" width="134" height="39" rx="8" fill="#78e7ce" stroke="#6a9caa" stroke-opacity=".5"/>
+<path transform="translate(13 11) scale(.75)" d="M2 2h8v8H2z M14 2h8v8h-8z M2 14h8v8H2z M14 14h8v8h-8z" stroke="#061b27" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="40" y="25" fill="#061b27" font-family="Arial, sans-serif" font-weight="bold" font-size="14">Figure index</text></svg>
