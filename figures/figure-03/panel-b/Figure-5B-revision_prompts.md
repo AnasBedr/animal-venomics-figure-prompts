@@ -6,7 +6,7 @@ The two edits below are in chronological order. The sequences, predictions, attr
 
 ## Revision 1
 
-**Interpretation of model outputs** · Input: original Figure 5B
+**Interpretation of model outputs** · Figure 5B
 
 ---
 
