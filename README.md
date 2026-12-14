@@ -1,7 +1,7 @@
 ![Animal Venomics — Figure prompts and provenance](assets/header.svg)
 
-<h1 align="center">Trustworthy Artificial Intelligence in Animal Venomics</h1>
-<p align="center"><em>Methodological Challenges, Explainability, and Reporting Practices</em></p>
+<h1 align="center">Artificial intelligence in animal venom research</h1>
+<p align="center"><em>Advances, challenges and future directions</em></p>
 
 <p align="center"><strong>11 prompts</strong> &nbsp; · &nbsp; <strong>5 numbered figures</strong> &nbsp; · &nbsp; <strong>1 graphical abstract</strong></p>
 
