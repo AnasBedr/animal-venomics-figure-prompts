@@ -1,4 +1,14 @@
-![Animal Venomics — Figure prompts and provenance](assets/header.svg)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/header.svg">
+  <img src="assets/venomics-motion.svg" width="100%" alt="AI in Animal Venomics — A viper and a scorpion flank a rotating neural network">
+</picture>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/venom-circle-static.svg">
+    <img src="assets/venom-circle.svg" width="640" alt="Twelve venomous animals including a viper, scorpion, jellyfish, spider, cone snail, lionfish, wasp, stingray, centipede, octopus, Gila monster and sea anemone">
+  </picture>
+</p>
 
 <h1 align="center">Artificial intelligence in animal venom research</h1>
 <p align="center"><em>Advances, challenges and future directions</em></p>
@@ -42,7 +52,7 @@ The 17 revisions comprise seven earlier edits and ten later updates. The archive
 
 **Google Gemini (Nano Banana)** generated the original illustrations for Figures 1–5. **OpenAI ChatGPT** assisted with the subsequent revisions, including programmatic redrawing of labels, charts and diagrams for the high-resolution PNGs. The [graphical abstract redesign](figures/graphical-abstract/revision_prompts.md) was generated with **OpenAI ChatGPT**.
 
-The repository banner is separate from the manuscript figures. Its illustration was generated with OpenAI’s image generation tool and combined with typography in SVG.
+The repository banner is separate from the manuscript figures. Its illustration was generated with OpenAI’s image generation tool and combined with typography in SVG. The animated version adds a rotating network, a tongue flick and a droplet at the stinger. The rotating gallery features twelve stylized examples of venomous animals. [Static banner](assets/header.svg) · [Static gallery](assets/venom-circle-static.svg).
 
 ## Reading the archive
 
