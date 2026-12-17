@@ -1,3 +1,5 @@
+[Jump to the latest revision](#latest-revision)
+
 [← Figure 3](../README.md) · [Initial prompt](initial_prompt.md) · [Revision 1](#revision-1) · [Revision 2](#revision-2)
 
 # Figure 3A · Revision prompts
@@ -155,3 +157,28 @@ Replace the existing text with:
 **4. Preserve scientific accuracy.**
 
 Do not change any numerical values, percentages, entry counts, axis labels, taxonomic names, source attribution or DOI. Preserve all other elements exactly as they appear in the original image. Do not redesign the figure.
+
+---
+
+## Latest revision
+
+**Figure 3A · ChatGPT-assisted revision** · [Initial prompt](initial_prompt.md)  
+**Reference artwork** · `Figure-3-high-resolution.png`
+
+The following editorial prompt reconstructs the changes visible in the revised figure. It is not a verbatim transcript. The original artwork was generated with Google Gemini. ChatGPT assisted with the revisions, including programmatic redrawing of labels and diagrams.
+
+### Editing prompt
+
+Edit the supplied artwork for Figure 3A. Preserve the composition, use a white background and match the navy and teal typography across the series. Keep the original illustrations where possible.
+
+Preserve the horizontal stacked bars and 2025 balance scale. Redraw the bars on a shared 0–100% axis. Use navy for Squamata, Araneae, Neogastropoda and Scorpiones combined, and cyan for all remaining orders. Keep the share for the smaller segment just outside each bar.
+
+| Release | Entries | Four orders | Remaining orders |
+| --- | ---: | ---: | ---: |
+| 2005 | 1,379 | 95.50% | 4.50% |
+| 2015 | 6,012 | 94.63% | 5.37% |
+| 2025 | 7,418 | 89.77% | 10.23% |
+
+Use the entry counts and combined shares from [Kirchhoff et al. (2026)](https://doi.org/10.1093/database/baag032). Calculate each remaining share as 100% minus the published share. Label the denominator as entries with venom tissue annotations. Retain the citation below the takeaway. Describe the potential implications of imbalance cautiously.
+
+Export the complete figure as a single high-resolution PNG. Check the labels, legends and arrows at manuscript size and inspect the final image for clipping.

@@ -1,3 +1,5 @@
+> [Latest revision prompt](revision_prompts.md#latest-revision) · The original prompt follows unchanged.
+
 Flat vector scientific diagram labeled **"(B)"** on the top left on a pure solid white (`#FFFFFF`) background consisting of four side-by-side rounded vertical cards with thin grey borders and sans-serif labels:
 
 - **Card 1 — Title: "1. Feature Attribution"**:

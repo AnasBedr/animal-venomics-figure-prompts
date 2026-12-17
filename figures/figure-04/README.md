@@ -2,7 +2,7 @@
 
 # Figure 4 · Sequence partitioning and functional annotation
 
-[View the combined prompt for panels A and B](initial_prompt.md) · Artwork review pending
+[View the combined prompt for panels A and B](initial_prompt.md) · **1 revision**
 
 
 | Panel | Subject |
@@ -10,7 +10,7 @@
 | A · Top | Random and cluster-based partitioning |
 | B · Bottom | Pharmacological mechanisms grouped under “neurotoxic” |
 
-## Generation metadata
+## Original generation metadata
 
 | Record | Available information |
 | :--- | :--- |
@@ -25,9 +25,21 @@
 
 ## Revision history
 
-The supplied prompt reflects the revised qualitative comparison in panel A. Earlier artwork included numerical scores. Separate revision prompts have not been supplied.
+[A and B (1)](revision_prompts.md)
+
+The combined revision uses neutral cluster names, distinguishes fitting, selection and evaluation, and qualifies the interpretation of broad functional labels.
+
+**Latest artwork** · `Figure-4-high-resolution.png` (excluded from this repository)
+
+OpenAI ChatGPT assisted with the latest revisions and programmatic rendering. Each “Latest revision” section contains a reconstructed editing prompt.
 
 ## Author review
+
+- [ ] Confirm the final artwork, caption and source references.
+- [ ] Record the reviewer, review date and approved version.
+
+<details>
+<summary>Earlier review notes (excluded from the revision count)</summary>
 
 - [ ] **A** · Describe the comparison as conceptual in the caption. Verify that the final artwork omits unsupported accuracy values.
 - [ ] **A** · Check that the arrows distinguish training, validation and held-out testing. Consider neutral cluster names to avoid implying that named toxin categories are mutually exclusive.
@@ -35,3 +47,5 @@ The supplied prompt reflects the revised qualitative comparison in panel A. Earl
 - [ ] Verify labels and source references against the final artwork.
 - [ ] Document any manual changes and confirm the figure disclosure.
 - [ ] Record reviewer, review date and approved file version.
+
+</details>

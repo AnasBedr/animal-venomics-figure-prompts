@@ -1,3 +1,5 @@
+> [Latest revision prompt](revision_prompts.md#latest-revision) · The original prompt follows unchanged.
+
 Flat vector scientific diagram labeled **"(A)"** on the top left on a pure solid white (`#FFFFFF`) background with dark navy (`#0F2537`), bright cyan (`#00A8E8`), and gold (`#D99B26`) palette and crisp sans-serif typography, organized into three horizontal rows where left-side representations point via cyan arrows into dark-navy rounded model cards on the right:
 
 - **Row 1:** Left header **"(1) 1D Primary Sequence"** above a horizontal amino-acid sequence (`CYS - VAL - PRO - SER - GLU - CYS - ARG - ASP - CYS - MET - PHE - CYS - THR`) with gold brackets above linking the four **CYS** residues labeled **"Conserved Cys framework"**, and **"1D Primary Sequence & Evolutionary PSSM"** below. Cyan arrow points right to a dark-navy rounded card with a glowing cyan microchip icon and white text: **"Protein Language Models (ESM-2, ProtT5, Transformer Encoders)"**.

@@ -2,7 +2,7 @@
 
 # Figure 5 · Explainability and proposed applications
 
-**Three author-supplied panel prompts** · Artwork review pending
+**Three author-supplied panel prompts** · **6 revisions**
 
 | Panel | Subject | Record |
 | --- | --- | --- |
@@ -12,7 +12,7 @@
 
 The PNG filenames identify the panels. The images are not included.
 
-## Generation metadata
+## Original generation metadata
 
 | Record | Available information |
 | :--- | :--- |
@@ -27,9 +27,21 @@ The PNG filenames identify the panels. The images are not included.
 
 ## Revision history
 
-No separate revision prompts supplied.
+[A (1)](panel-a/revision_prompts.md) · [B (3)](panel-b/revision_prompts.md) · [C (2)](panel-c/revision_prompts.md)
+
+Panel A separates illustrative inputs. Panel B distinguishes predictions from biological evidence, adds chart scales and shows reconstruction. Panel C identifies proposed applications and the need for experimental evaluation.
+
+**Latest artwork** · `Figure-5-high-resolution.png` (excluded from this repository)
+
+OpenAI ChatGPT assisted with the latest revisions and programmatic rendering. Each “Latest revision” section contains a reconstructed editing prompt.
 
 ## Author review
+
+- [ ] Confirm the final artwork, caption and source references.
+- [ ] Record the reviewer, review date and approved version.
+
+<details>
+<summary>Earlier review notes (excluded from the revision count)</summary>
 
 The following suggestions concern the artwork only. The archived prompts retain the wording supplied by the author.
 
@@ -40,3 +52,5 @@ The following suggestions concern the artwork only. The archived prompts retain 
 - [ ] Verify labels and source references against the final artwork.
 - [ ] Document any manual changes and confirm the figure disclosure.
 - [ ] Record reviewer, review date and approved file version.
+
+</details>

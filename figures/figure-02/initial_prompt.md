@@ -1,3 +1,5 @@
+> [Latest revision prompt](revision_prompts.md#latest-revision) · The original prompt follows unchanged.
+
 Create a publication-quality, two-panel vertical vector scientific diagram on a pure solid white (`#FFFFFF`) background with dark navy (`#0F2537`), bright cyan (`#00A8E8`), slate blue, and gold (`#D99B26`) illustrations and clean sans-serif typography.
 
 **Panel (A) — Top Half:**

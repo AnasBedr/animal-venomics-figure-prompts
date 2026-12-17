@@ -1,28 +1,14 @@
 [← All figures](../../README.md)
 
 # Graphical abstract
-### AI in Animal Venom Discovery & Therapeutics
+### Artificial intelligence in animal venom research
 
-[View original prompt](initial_prompt.md) · [Scientific review](#scientific-review)
+[Original prompt](initial_prompt.md) · [Redesign (1)](revision_prompts.md)
 
-| Record | Details |
-| --- | --- |
-| Identifier | GA · Unnumbered graphical abstract |
-| Prompt source | Original generation prompt supplied by the author |
-| Platform | **Gemini 4 Hydrogen** |
-| Image model | **Nano Banana 3** |
-| Method | Built-in image generation and editing in Gemini |
-| Attribution source | Author disclosure |
-| Generation date | Not recorded |
-| Generation settings | Not recorded |
-| Revisions and manual changes | Awaiting documentation |
-| Final artwork | Awaiting confirmation |
+## Revision history
 
-## Scientific review
+**1 revision** · OpenAI ChatGPT · 17 December 2026
 
-These editorial checks apply to the final artwork. The archived prompt preserves the original wording.
+The redesign added genomics, separated attention and contact maps, and replaced the substitution example with an attribution chart. The four checklist themes summarize Table 2.
 
-- [ ] Label the depicted classification change as a hypothetical model prediction.
-- [ ] Distinguish attention weights from experimentally established residue contacts.
-- [ ] Use “Reporting guidance” for TRIPOD+AI and DOME. Avoid a seal implying endorsement.
-- [ ] Check the final labels, artwork and caption disclosure against the manuscript.
+The archived redesign prompt identifies the previous artwork as a visual reference. The maps and feature attribution bars are schematic. Manuscript artwork is excluded.

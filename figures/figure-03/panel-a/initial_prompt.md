@@ -1,3 +1,5 @@
+> [Latest revision prompt](revision_prompts.md#latest-revision) · The original prompt follows unchanged.
+
 Flat vector scientific diagram labeled **"(A)"** on the top left on a pure white (`#FFFFFF`) background with dark navy (`#0F2537`), bright cyan (`#00A8E8`), sky blue, and muted slate-blue tones inside a rounded thin slate border.
 
 - **Left Half (Horizontal Bar Chart):** Seven ranked taxa rows from top to bottom, each paired with a silhouette icon on the left, bold taxon name + common name subtitle, and horizontal bar with percentage and count labels on the right:
