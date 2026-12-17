@@ -1,0 +1,16 @@
+# Graphical abstract — Revision 1
+
+[Figure index](../../README.md#figure-index) · [Initial prompt](initial_prompt.md)
+
+The graphical abstract was generated using **OpenAI ChatGPT** on 17 December 2026, with the previous artwork as a visual reference. The diagrams, heatmaps and feature attribution bars are schematic.
+
+## Prompt sent to the image generator
+
+```text
+Redesign the attached graphical abstract for an academic narrative review. Generate a single polished high-resolution landscape 3:2 scientific figure on pure white, full bleed with clean margins. Preserve the reference's flat precise biomedical illustrations and navy / azure / teal palette, with a more balanced aligned layout and much more readable typography. All text must be exactly as specified, in a modern sans serif. No extra text, no logos, no numbers, no decorative background. 
+Centered bold navy title on one line: “Artificial Intelligence in Animal Venom Research”. Thin turquoise rule below. Main area is three equal white columns, each with its bold navy heading aligned at same height, and two simple azure right arrows in the gutters halfway up, indicating left-to-right reading order. 
+LEFT heading “Venomics Data”. At top an elegant dark navy silhouette pair of a snake and a scorpion, anatomically correct. Below, three neatly stacked small blue scientific illustrations with aligned labels: DNA double helix “Genomics”, single RNA strand “Transcriptomics”, mass spectrum peaks “Proteomics (LC–MS/MS)”. 
+CENTER heading “Models and Explainability”. At top, a small blue protein ribbon cartoon beside an abstract neural network with caption “Machine learning and deep learning”. Beneath show TWO clearly separate small square schematic blue heatmaps side by side, a diffuse asymmetric pattern on left captioned “Attention map” and a sparse symmetric pattern with diagonal on right captioned “Contact map”. Beneath these show a horizontal bar plot of 4 blue bars of different lengths with caption “Feature attribution”. No amino acids, mutation labels, or toxicity labels.
+RIGHT heading “Therapeutic Applications”. Two generously sized blue illustrations stacked, each with its own centered two-line caption. Upper icon a classical Y-shaped antibody beside a small ribbon protein, caption “Recombinant antivenom development”. Lower icon a blue short coiled peptide ribbon and a simple outlined medicine capsule, caption “Venom-derived therapeutics”. No molecular target names.
+The bottom third is a visually distinct full-width light icy-blue band. On top of band center a teal outlined clipboard with checkmarks beside bold dark teal heading “Proposed Reporting Checklist”. Below this heading use four equally spaced columns separated by thin teal vertical rules. Each column has one bold heading then two short separate lines in regular navy type, all centered. Column 1 heading “Data quality” lines “Taxonomic bias” and “Annotation uncertainty”. Column 2 heading “Model evaluation” lines “Data leakage” and “Generalizability”. Column 3 heading “Interpretability” lines “Biological relevance” and “Experimental validation”. Column 4 heading “Reproducibility” lines “Data availability” and “Code availability”. Check every label for spelling and alignment. Leave comfortable padding on all edges. Do not reproduce any other text from the original.
+```
